@@ -1,0 +1,414 @@
+/* JUS. Cookie Manager — yönetici arayüzü (JUS marka tasarımı) */
+
+:root {
+	--jus-navy: #24214e;
+	--jus-navy-600: #2f2b66;
+	--jus-accent: #e83e5a;
+	--jus-ink: #1f2330;
+	--jus-muted: #5b6270;
+	--jus-line: #e4e6ec;
+	--jus-bg: #f4f5f8;
+}
+
+.jus-wrap {
+	max-width: 1040px;
+}
+
+.jus-wrap .button,
+.jus-wrap .button-primary {
+	border-radius: 6px;
+}
+
+/* Üst başlık: "JUS." wordmark + modül adı */
+.jus-topbar {
+	display: flex;
+	align-items: baseline;
+	gap: 14px;
+	margin: 14px 0 6px;
+}
+
+.jus-logo {
+	height: 30px;
+	width: auto;
+	display: block;
+}
+
+.jus-topbar-sub {
+	font-size: 14px;
+	color: var(--jus-muted);
+	border-left: 1px solid var(--jus-line);
+	padding-left: 14px;
+}
+
+/* Bağlantı bekleniyor şeridi (ilk tasarımın üstünde) */
+.jus-pending-bar {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	flex-wrap: wrap;
+	background: #fff8ea;
+	border: 1px solid #f3d9a6;
+	border-left: 4px solid #e0a43b;
+	border-radius: 10px;
+	padding: 12px 16px;
+	margin: 14px 0 0;
+}
+
+.jus-pending-text {
+	flex: 1;
+	min-width: 220px;
+	color: #6b5420;
+	font-size: 13px;
+}
+
+.jus-pending-bar form {
+	margin: 0;
+}
+
+.jus-btn-navy {
+	background: var(--jus-navy);
+	color: #fff;
+	padding: 9px 16px;
+}
+
+.jus-btn-navy:hover {
+	background: var(--jus-navy-600);
+	color: #fff;
+}
+
+/* Hero */
+.jus-hero {
+	position: relative;
+	overflow: hidden;
+	border-radius: 14px;
+	background: radial-gradient(1200px 400px at 85% -40%, #3a356f 0%, rgba(58, 53, 111, 0) 60%), linear-gradient(135deg, var(--jus-navy) 0%, var(--jus-navy-600) 100%);
+	color: #fff;
+	padding: 34px 36px;
+	margin: 14px 0 18px;
+	box-shadow: 0 10px 30px rgba(36, 33, 78, 0.18);
+}
+
+.jus-hero::after {
+	content: "";
+	position: absolute;
+	right: -60px;
+	bottom: -90px;
+	width: 240px;
+	height: 240px;
+	border-radius: 50%;
+	background: radial-gradient(circle at 30% 30%, rgba(232, 62, 90, 0.45), rgba(232, 62, 90, 0) 70%);
+	pointer-events: none;
+}
+
+.jus-hero-body {
+	position: relative;
+	max-width: 640px;
+}
+
+.jus-hero-badge {
+	display: inline-block;
+	font-size: 12px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: #fff;
+	background: rgba(255, 255, 255, 0.14);
+	border: 1px solid rgba(255, 255, 255, 0.22);
+	padding: 4px 12px;
+	border-radius: 999px;
+}
+
+.jus-hero-title {
+	margin: 14px 0 8px;
+	font-size: 26px;
+	line-height: 1.2;
+	font-weight: 800;
+	color: #fff;
+}
+
+.jus-hero-text {
+	margin: 0 0 20px;
+	font-size: 15px;
+	line-height: 1.6;
+	color: rgba(255, 255, 255, 0.86);
+}
+
+.jus-hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0;
+}
+
+/* Butonlar */
+.jus-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	font-size: 14px;
+	font-weight: 600;
+	padding: 11px 20px;
+	border-radius: 8px;
+	border: 1px solid transparent;
+	transition: transform 0.05s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.jus-btn:active {
+	transform: translateY(1px);
+}
+
+.jus-btn-accent {
+	background: var(--jus-accent);
+	color: #fff;
+	box-shadow: 0 6px 16px rgba(232, 62, 90, 0.35);
+}
+
+.jus-btn-accent:hover {
+	background: #d8324d;
+	color: #fff;
+}
+
+.jus-btn-ghost {
+	background: rgba(255, 255, 255, 0.08);
+	color: #fff;
+	border-color: rgba(255, 255, 255, 0.4);
+}
+
+.jus-btn-ghost:hover {
+	background: rgba(255, 255, 255, 0.16);
+	color: #fff;
+}
+
+/* Özellik kartları */
+.jus-features {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 16px;
+	margin: 0 0 18px;
+}
+
+.jus-feature {
+	background: #fff;
+	border: 1px solid var(--jus-line);
+	border-radius: 12px;
+	padding: 20px;
+}
+
+.jus-feature-ic {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 42px;
+	height: 42px;
+	border-radius: 10px;
+	background: rgba(36, 33, 78, 0.07);
+	color: var(--jus-navy);
+	margin-bottom: 12px;
+}
+
+.jus-feature-ic svg {
+	width: 22px;
+	height: 22px;
+}
+
+.jus-feature strong {
+	display: block;
+	font-size: 15px;
+	color: var(--jus-ink);
+	margin-bottom: 4px;
+}
+
+.jus-feature p {
+	margin: 0;
+	font-size: 13px;
+	line-height: 1.55;
+}
+
+.jus-footnote {
+	color: var(--jus-muted);
+	font-size: 13px;
+	margin: 4px 2px 0;
+}
+
+/* Kartlar (pending / connected / panel) */
+.jus-wrap .jus-card {
+	background: #fff;
+	border: 1px solid var(--jus-line);
+	border-radius: 12px;
+	padding: 22px 26px;
+	margin: 16px 0;
+}
+
+.jus-wrap .jus-card-slim {
+	padding: 12px 26px;
+}
+
+.jus-card-title {
+	margin-top: 0;
+	font-size: 17px;
+	color: var(--jus-ink);
+}
+
+.jus-muted {
+	color: var(--jus-muted);
+}
+
+.jus-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 14px;
+	align-items: center;
+}
+
+.jus-actions form {
+	margin: 0;
+}
+
+/* Overview kartları */
+.jus-overview {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 14px;
+	margin: 16px 0;
+}
+
+.jus-ov-card {
+	background: #fff;
+	border: 1px solid var(--jus-line);
+	border-radius: 12px;
+	padding: 16px 18px;
+	border-top: 3px solid var(--jus-navy);
+}
+
+.jus-ov-label {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #868c99;
+	margin-bottom: 6px;
+}
+
+.jus-ov-value {
+	font-size: 16px;
+	color: var(--jus-ink);
+}
+
+/* Durum rozetleri */
+.jus-pill {
+	display: inline-block;
+	padding: 2px 11px;
+	border-radius: 999px;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.jus-pill-ok {
+	background: #e7f5ec;
+	color: #1b7a3d;
+}
+
+.jus-pill-warn {
+	background: #fcf2e1;
+	color: #9a6400;
+}
+
+/* Paket kartları */
+.jus-plans {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 14px;
+	margin-top: 8px;
+}
+
+.jus-plan {
+	border: 1px solid var(--jus-line);
+	border-radius: 12px;
+	padding: 18px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.jus-plan-current {
+	border-color: var(--jus-navy);
+	box-shadow: 0 0 0 1px var(--jus-navy);
+}
+
+.jus-plan-name {
+	font-size: 16px;
+	font-weight: 700;
+	color: var(--jus-ink);
+}
+
+.jus-plan-price {
+	font-size: 20px;
+	font-weight: 800;
+	color: var(--jus-navy);
+}
+
+.jus-plan-feats {
+	margin: 4px 0;
+	padding-left: 18px;
+	color: var(--jus-muted);
+	flex: 1;
+}
+
+.jus-plan-feats li {
+	margin: 3px 0;
+}
+
+.jus-plan .button {
+	align-self: flex-start;
+}
+
+/* Bağlı durum kartı (panel gömülmez; JUS panelinde yeni sekmede açılır) */
+.jus-connected .jus-status-table {
+	margin: 12px 0 8px;
+}
+
+.jus-connected .jus-status-table th {
+	width: 180px;
+	font-weight: 600;
+}
+
+.jus-connected-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-top: 12px;
+}
+
+.jus-connected-actions form {
+	margin: 0;
+}
+
+/* İkincil / tehlike aksiyonları */
+.jus-disconnect {
+	margin: 0;
+}
+
+.jus-danger {
+	color: #b32d2e;
+	text-decoration: none;
+}
+
+.jus-danger:hover {
+	color: #8a2424;
+}
+
+.jus-error {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+@media (max-width: 920px) {
+	.jus-features {
+		grid-template-columns: 1fr;
+	}
+	.jus-overview {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}

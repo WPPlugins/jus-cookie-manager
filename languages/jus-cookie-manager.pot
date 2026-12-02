@@ -1,0 +1,198 @@
+# Copyright (C) 2026 JUS.
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: JUS. Cookie Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jus-cookie-manager\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-01T06:21:11+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: jus-cookie-manager\n"
+
+#. Name of the plugin
+#: jus-cookie-manager.php
+msgid "JUS. Cookie Manager"
+msgstr ""
+
+#. Description of the plugin
+#: jus-cookie-manager.php
+msgid "KVKK and GDPR compliant cookie consent banner with Google Consent Mode v2 and WP Consent API support. Start free, upgrade when you need more."
+msgstr ""
+
+#. Author of the plugin
+#: jus-cookie-manager.php
+msgid "JUS"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:51 includes/class-jus-cookie-admin.php:52 includes/class-jus-cookie-admin.php:277
+msgid "JUS."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:93
+msgid "Ayarlar"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:242
+msgid "Bu sayfaya erişim yetkiniz yok."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:279
+msgid "Çerez Yönetimi"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:296
+msgid "Bağlantı bekleniyor"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:297
+msgid "Portalda sitenizi hesabınıza bağlamayı tamamladıysanız durumu kontrol edin."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:301
+msgid "Durumu kontrol et"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:309
+msgid "KVKK & GDPR uyumlu"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:310
+msgid "Çerez onayınızı tek panelden yönetin"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:311
+msgid "JUS. hesabınıza bağlanın; çerez banner'ınızı tasarlayıp yayınlayın, ziyaretçi onaylarını güvenle saklayın. Ücretsiz başlayın, dilerseniz kredi kartıyla üst pakete geçin."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:330
+msgid "Ücretsiz başla — yeni hesap"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:332
+msgid "Mevcut hesapla bağlan"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:343
+msgid "Hazır çerez banner'ı"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:344
+msgid "KVKK/GDPR uyumlu banner sitenize otomatik eklenir; tasarımı panelden değiştirirsiniz."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:348
+msgid "Onay kayıtları"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:349
+msgid "Ziyaretçilerin çerez tercihleri güvenle saklanır; gerektiğinde kanıt olarak sunulur."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:353
+msgid "Kolay yükseltme"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:354
+msgid "Trafiğiniz büyüdükçe kredi kartıyla birkaç saniyede üst pakete geçersiniz."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:370
+msgid "Bağlandığınızda banner JUS. üzerinden yüklenir, seçtiğiniz paketin aylık görüntülenme limiti geçerli olur ve istediğiniz zaman bağlantıyı kaldırabilirsiniz."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:371
+msgid "Kullanım Koşulları"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:372
+msgid "Gizlilik Politikası"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:401
+msgid "Ücretsiz"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:405
+msgid "Siteniz JUS. hesabınıza bağlı"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:408
+msgid "Site"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:409
+msgid "Paket"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:412
+msgid "Çerez banner'ı"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:413
+msgid "Sitenizde yayında"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:413
+msgid "Henüz yayında değil"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:417
+msgid "Banner tasarımı, onay kayıtları ve paket yükseltme JUS. panelinde yapılır. Panel yeni sekmede açılır."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:423
+msgid "JUS. panelini aç"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:429
+msgid "Durumu yenile"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:435
+msgid "Bağlantıyı kaldır"
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:450
+msgid "Siteniz JUS. hesabınıza bağlandı."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:451
+msgid "Portalda bağlamayı tamamladıysanız \"Durumu kontrol et\"e basın."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:452
+msgid "Bağlantı henüz tamamlanmadı. Portalda sitenizi hesabınıza bağlayıp tekrar deneyin."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:453
+msgid "Bağlantı kaldırıldı."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:454
+msgid "Bağlantı kaldırılamadı. Lütfen tekrar deneyin."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:455
+msgid "JUS. paneli şu anda açılamadı. Lütfen tekrar deneyin."
+msgstr ""
+
+#: includes/class-jus-cookie-admin.php:476
+msgid "Yetkiniz yok."
+msgstr ""
+
+#: includes/class-jus-cookie-api-client.php:49
+msgid "Site henüz JUS'a bağlı değil."
+msgstr ""
+
+#: includes/class-jus-cookie-api-client.php:78
+msgid "Panel oturumu açılamadı."
+msgstr ""
+
+#: includes/class-jus-cookie-api-client.php:353 includes/class-jus-cookie-api-client.php:402
+#, php-format
+msgid "JUS. servisine ulaşılamadı (HTTP %d)."
+msgstr ""
